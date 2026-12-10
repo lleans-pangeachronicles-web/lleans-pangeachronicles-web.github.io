@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finalizadas las mejoras y sigo sin tema principal — PANGEA: Chronicles of the Lost Continent</title>
+  <meta name="description" content="Entrada del diario de desarrollo original de PANGEA (2009-05-20)">
+  <link rel="canonical" href="https://www.pangeachronicles.com/historia/blog/2009-05-20-finalizadas-las-mejoras-y-sigo-sin-tema-principal/">
+  <meta name="theme-color" content="#0b0a0c">
+
+  <!-- Versiones de la página en cada idioma -->
+  <link rel="alternate" hreflang="es" href="https://www.pangeachronicles.com/historia/blog/2009-05-20-finalizadas-las-mejoras-y-sigo-sin-tema-principal/">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, X, Facebook, Discord…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:title" content="Finalizadas las mejoras y sigo sin tema principal — PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:description" content="Entrada del diario de desarrollo original de PANGEA (2009-05-20)">
+  <meta property="og:url" content="https://www.pangeachronicles.com/historia/blog/2009-05-20-finalizadas-las-mejoras-y-sigo-sin-tema-principal/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+
+  
+  
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/evil-empire.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className += " js";</script>
+  <script>
+  // Primera visita: idioma del navegador (si el visitante ya eligió, no se redirige).
+  try {
+    if (!localStorage.getItem("pangea-lang")) {
+      var n = (navigator.language || "es").slice(0, 2).toLowerCase();
+      if (["es", "ca", "gl", "eu"].indexOf(n) === -1) {
+        location.replace("/en" + location.pathname + location.search + location.hash);
+      }
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="PANGEA: Chronicles of the Lost Continent">
+        <img src="/assets/logo.webp" width="1100" height="612" alt="PANGEA: Chronicles of the Lost Continent">
+      </a>
+
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Navegación principal">
+        <ul><li><a href="/">Inicio</a></li><li><a href="/capturas/">Capturas</a></li><li><a href="/novedades/">Novedades</a></li><li><a href="/historia/" aria-current="page">Historia</a></li><li><a href="/prensa/">Prensa</a></li><li><a href="/descargas/">Descargas</a></li></ul>
+      </nav>
+
+      <div class="tools">
+        <a class="hdr-steam" href="https://store.steampowered.com/app/4394080/?utm_source=web&amp;utm_medium=referral&amp;utm_campaign=proximamente" target="_blank" rel="noopener" aria-label="Lista de deseados">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.4 2.4h1.6c.8-1.3 2.3-2.4 4.4-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          <span class="txt">Lista de deseados</span>
+        </a>
+        <nav class="lang" aria-label="Idioma">
+          <span aria-current="true">ES</span><a href="/en/historia/blog/" hreflang="en" lang="en" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    
+    <article class="blog blog-entry">
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+  <header class="long-head">
+    <h1>Finalizadas las mejoras y sigo sin tema principal</h1>
+    <p class="byline"><time datetime="2009-05-20">20 de mayo de 2009</time></p>
+    <p class="blog-tags"><span class="sr-only">Etiquetas: </span><span class="tag">Indiana Jones</span> <span class="tag">intro</span> <span class="tag">Lucasfilm</span> <span class="tag">musica</span> <span class="tag">optimización</span> <span class="tag">testeo</span></p>
+  </header>
+  <div class="prose blog-body" lang="es">
+    <p>Por fín he terminado de completar las mejoras de script de PANGEA. He estado desde el último post mejorando y optimizando las conversaciones del juego, aunque aún tengo pendiente jugar de nuevo toda la aventura y comprobar que los cambios y mejoras estan bien. Tras el consejo de José, del foro de WME, reescribí parte de las conversaciones, pero había un pequeño fallo de concepto que he tenido que solucionar de forma "casera" tras intentar contactar de nuevo con José sin conseguirlo. Ahora llega el momento de ver si funciona la solución, y creo que será así.</p>
+<p>Por otro lado, en el post anterior me pedían que describiera cómo sería el tema musical principal que me gustaría para PANGEA. La verdad es que me resulta difícil describir algo musical, ya que estoy más acostumbrado a describir cosas gráficas, siendo como soy diseñador y un completo inútil en cuanto al tema musical. Aún así, espero poder describirlo mínimamente bien.</p>
+<p>Cada vez que pienso en el tema principal perfecto para una Aventura Gráfica, siempre me viene el mismo a la cabeza: The Secret of Monkey Island. Recuerdo la primera vez que la oí. Fué a través del altavoz interno, y aún así de cutre me cautivó. Luego, oída con Adlib fué increíble, y en la versión CD me dejó ya sin palabras. Te mete de lleno en el ambiente del juego, sólamente con una imagen, la isla de Melee(tm), una frase (En lo más profundo del Caribe, la isla Melee) y la música. Luego, Monkey Island 2 tenía una versión más "dulce" del tema usado en la primera parte, muy acertada también.  También me gustaba mucho la de Loom, aunque esta era directamente una versión midi del "Lago de los Cisnes" (muy afortunadamente), de Tchaikovsky, casi nada.</p>
+<p>La intro de Maniac Mansion era mucho más cutre, pero llegué a cogerle cariño a aquella melodía en speaker. Era lo único que había musical en todo el juego, quitado de un par de momentos (cuando encendías la radio, creo recordar). Eso sí, la intro de Maniac Mansion 2, The Day of the Tentacle dió un salto de calidad enorme, tanto como el juego en sí, que revolucionó la forma de hacer aventuras gráficas en LucasArts, tanto a nivel gráfico como en otros muchos. Era una película de dibujos animados pura y dura, y encima incluía voces. Pa mear y no echar gota.</p>
+<p>La serie de Indiana Jones ya tenía un tema musical tan anclado en la mente del colectivo aventurero que no hizo falta crear ninguno para los juegos. El tema de John Williams abre las dos aventuras gráficas de Indy, Indiana Jones &amp; the last Crusade e Indiana Jones &amp; the fate of Atlantis. El primero, bastante primitivo al ser de 1989, tenía su BSO basada directamente en la de la película, sonando sólamente en algunas escenas. Me encantaba la música de Venecia y la del plano cuando viajabas. Años después, Lucasfilm sacó una versión CD para FM-TOWNS con gráficos en 256 colores y música digitalizada.  Por su parte, Atlantis tenía toda su música creada ex-proceso para el juego, excepto el archiconocido tema de Williams, siendo una verdadera delicia jugar con el Imuse de Michael Z. Land, ya implementado en MI2, ya que la música se mezclaba y cambiaba según las acciones que hicieras.</p>
+<p>Ya me gustó menos la intro de Sam &amp; Max Hit The Road, aunque quizás es porque el juego tampoco me entusiasmó demasiado.</p>
+<p>En definitiva, lo que busco para el tema principal es una música que describa la atmósfera del juego, el ambiente, el tono. En este caso es un juego que durante su primera parte se desarrolla enteramente de noche. Se desarrolla en una ciudad algo decadente, pero al mismo tiempo tiene toques de humor y alguna que otra situación surrealista. Por lo tanto, PANGEA necesitaría un tema algo oscuro, pero con toques alegres, dentro de una ambientación urbana, pero con un toque aventurero, pues la segunda parte Frank cambiará de escenarios y compartirá protagonismo con Paula, la chica que está intentando localizar.</p>
+<p>Quizás el compositor debería jugar al juego al menos un rato para pillarle el tono, y quizás ese ha sido el problema hasta ahora. Los músicos que han compuesto música hasta ahora, Oscar y Juan Pablo, no han jugado a PANGEA, (bueno, Juan Pablo jugó a una primitiva beta hace ya mucho tiempo, pero una vez ya compuesta su música). Se han basado en capturas de pantalla y en indicaciones mías. De todos modos no nos engañemos, la música que actualmente suena en PANGEA es, para mi, PERFECTA. Me encanta oirla, aunque tengo mis temas preferidos, como el de la cocina de la mansión, un tema muy "Monkey2" , o el del parque, o el tema de la espada de la intro interactiva.</p>
+<ul class="blog-links"><li><a href="http://www.youtube.com/watch?v=WjvD3C_nvBk" target="_blank" rel="noopener nofollow">http://www.youtube.com/watch?v=WjvD3C_nvBk</a></li><li><a href="http://www.youtube.com/watch?v=Rsui2EqOjYo" target="_blank" rel="noopener nofollow">http://www.youtube.com/watch?v=Rsui2EqOjYo</a></li><li><a href="http://www.youtube.com/watch?v=u5FY7wbDyEQ" target="_blank" rel="noopener nofollow">http://www.youtube.com/watch?v=u5FY7wbDyEQ</a></li><li><a href="http://www.youtube.com/watch?v=0HaYZsc66Bk" target="_blank" rel="noopener nofollow">http://www.youtube.com/watch?v=0HaYZsc66Bk</a></li><li><a href="http://www.indianajones.es/" target="_blank" rel="noopener nofollow">http://www.indianajones.es/</a></li><li><a href="http://es.wikipedia.org/wiki/John_Williams_%28compositor%29" target="_blank" rel="noopener nofollow">http://es.wikipedia.org/wiki/John_Williams_%28compositor%29</a></li><li><a href="http://www.youtube.com/watch?v=o3eSilCfRjA" target="_blank" rel="noopener nofollow">http://www.youtube.com/watch?v=o3eSilCfRjA</a></li><li><a href="http://www.youtube.com/watch?v=y9tY5KsJeac" target="_blank" rel="noopener nofollow">http://www.youtube.com/watch?v=y9tY5KsJeac</a></li><li><a href="http://es.wikipedia.org/wiki/IMUSE" target="_blank" rel="noopener nofollow">http://es.wikipedia.org/wiki/IMUSE</a></li><li><a href="http://www.youtube.com/watch?v=hVvuNmQewD0" target="_blank" rel="noopener nofollow">http://www.youtube.com/watch?v=hVvuNmQewD0</a></li></ul>
+  </div>
+  <p class="blog-orig"><a href="https://lleans-pangea.blogspot.com/2009/05/finalizadas-las-mejoras-y-tema.html" target="_blank" rel="noopener nofollow">Entrada original en Blogger</a></p>
+  <nav class="blog-nav" aria-label="Volver al índice del blog"><a class="prev" rel="prev" href="/historia/blog/2009-05-01-un-ano-de-los-primeros-testeos/"><small>Entrada anterior</small>Un año de los primeros testeos</a><a class="next" rel="next" href="/historia/blog/2009-05-24-nuevo-testeo-a-la-vista/"><small>Entrada siguiente</small>Nuevo testeo a la vista.</a></nav>
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+</article>
+
+  </main>
+
+  <footer class="site-footer">
+    <section class="wishlist">
+      <h2>Añádelo a tu lista de deseados</h2>
+      <iframe src="https://store.steampowered.com/widget/4394080/" title="PANGEA en Steam" width="646" height="190" loading="lazy"></iframe>
+    </section>
+    
+    
+    <p class="legal">
+      © 2026 Lleans Games Studio ·
+      Contacto:
+      <a href="mailto:frank.frantic@pangeachronicles.com">frank.frantic@pangeachronicles.com</a>
+    </p>
+    <p class="credit">Tipografía Evil Empire, de Tup Wanders (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)</p>
+  </footer>
+
+  <script src="/js/site.js" defer></script>
+  <!-- Cloudflare Web Analytics (sin cookies) -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9573682efcec49629a2da92417e5b42c"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevos avances, Iron Maiden y Cumpleaños — PANGEA: Chronicles of the Lost Continent</title>
+  <meta name="description" content="Entrada del diario de desarrollo original de PANGEA (2008-10-26)">
+  <link rel="canonical" href="https://www.pangeachronicles.com/historia/blog/2008-10-26-nuevos-avances-iron-maiden-y-cumpleanos/">
+  <meta name="theme-color" content="#0b0a0c">
+
+  <!-- Versiones de la página en cada idioma -->
+  <link rel="alternate" hreflang="es" href="https://www.pangeachronicles.com/historia/blog/2008-10-26-nuevos-avances-iron-maiden-y-cumpleanos/">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, X, Facebook, Discord…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:title" content="Nuevos avances, Iron Maiden y Cumpleaños — PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:description" content="Entrada del diario de desarrollo original de PANGEA (2008-10-26)">
+  <meta property="og:url" content="https://www.pangeachronicles.com/historia/blog/2008-10-26-nuevos-avances-iron-maiden-y-cumpleanos/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+
+  
+  
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/evil-empire.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className += " js";</script>
+  <script>
+  // Primera visita: idioma del navegador (si el visitante ya eligió, no se redirige).
+  try {
+    if (!localStorage.getItem("pangea-lang")) {
+      var n = (navigator.language || "es").slice(0, 2).toLowerCase();
+      if (["es", "ca", "gl", "eu"].indexOf(n) === -1) {
+        location.replace("/en" + location.pathname + location.search + location.hash);
+      }
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="PANGEA: Chronicles of the Lost Continent">
+        <img src="/assets/logo.webp" width="1100" height="612" alt="PANGEA: Chronicles of the Lost Continent">
+      </a>
+
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Navegación principal">
+        <ul><li><a href="/">Inicio</a></li><li><a href="/capturas/">Capturas</a></li><li><a href="/novedades/">Novedades</a></li><li><a href="/historia/" aria-current="page">Historia</a></li><li><a href="/prensa/">Prensa</a></li><li><a href="/descargas/">Descargas</a></li></ul>
+      </nav>
+
+      <div class="tools">
+        <a class="hdr-steam" href="https://store.steampowered.com/app/4394080/?utm_source=web&amp;utm_medium=referral&amp;utm_campaign=proximamente" target="_blank" rel="noopener" aria-label="Lista de deseados">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.4 2.4h1.6c.8-1.3 2.3-2.4 4.4-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          <span class="txt">Lista de deseados</span>
+        </a>
+        <nav class="lang" aria-label="Idioma">
+          <span aria-current="true">ES</span><a href="/en/historia/blog/" hreflang="en" lang="en" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    
+    <article class="blog blog-entry">
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+  <header class="long-head">
+    <h1>Nuevos avances, Iron Maiden y Cumpleaños</h1>
+    <p class="byline"><time datetime="2008-10-26">26 de octubre de 2008</time></p>
+    <p class="blog-tags"><span class="sr-only">Etiquetas: </span><span class="tag">interface</span> <span class="tag">Iron Maiden</span> <span class="tag">pangea</span></p>
+  </header>
+  <div class="prose blog-body" lang="es">
+    <p>Bueno, estos días he tenido al fin un poco de tiempo para dedicarlo a PANGEA.  Hacía tiempo que quería implementar una mejora, y por fín he tenido tiempo de volcarme en ella.</p>
+<p>La mejora consiste en el doble clic. Hasta ahora, el doble clic hacía que el personaje corriera hasta el punto indicado. Pues bien, ahora, con el doble clic en un objeto, Frank corre hasta él y ejecuta la opción por defecto, que es "mirar a".  En salidas de pantalla, con el doble clic ejecuta la acción de cambio de escenario; en las puertas, con el doble clic, las abre y cambia de escenario, y en los personajes, ejecuta la opción de "hablar a".  Esto da más dinamismo a la jugabilidad.</p>
+<p>Ahora mismo estoy haciendo el tercer testeo oficial, una vez implementada esta mejora, y en cuanto consiga terminarlo, volveré a intentar un tercer testeo con los testers, a ver si esta vez se implican un poco y le meten más caña que en el segundo, que como comenté en el post anterior, fué un poco decepcionante.</p>
+<p>En otro orden de cosas, ya que PANGEA estuvo algún tiempo inactivo, debido a mi imposibilidad de volcarme en él por cuestiones personales y por otros proyectos, he pensado en colgar uno de los proyectos responsables de este momentáneo abandono del desarrollo del juego.  El proyecto en cuestión es un concurso anual que organiza la página web oficial del grupo inglés de heavy metal IRON MAIDEN. Es un concurso que premia la mejor postal navideña inspirada en el grupo, y que el grupo utiliza para felicitar la navidad a su fan club. Llevo participando desde el año 2001, en el cual quedé segundo. Al año siguiente volví a quedar segundo, y en 2003, por fin, conseguí alzarme con el primer puesto, y mi tarjeta viajó por todo el mundo, vía web y vía correo ordinario, pues todos los miembros del fan club a nivel mundial recibieron mi tarjeta impresa.  Incluso el fan club tuvo el detalle de enviarme unas 20 tarjetas para poder felicitar yo mismo la  Navidad con las tarjetas del fan club. La verdad, fué un pasote pues además me regalaron un montón de cosas firmadas, discos, hasta incluso una chaqueta. Desde entonces, no se si debido a política interna del fan club, o debido a otros motivos, mi trabajo ha dejado de ser reconocido en este concurso. He intentado otros estilos, he mejorado exponencialmente la calidad de esos primeros trabajos, dedicado más horas y más esfuerzo, pero el resultado siempre ha sido el mismo: ninguno. Este año no espero ninguna novedad al respecto, pero este concurso me sirve de termómetro personal, para comprobar mi nivel de ilustración, y porque me divierte dibujar con mi tableta gráfica, aunque sea un par de veces al año.</p>
+<p>Voy a colgar mis trabajos para el concurso en este blog, aunque ahora no es el momento, pues la navidad aún nos pilla un poco lejos, pero en Diciembre, iré colgando paulatinamente todas las tarjetas que he ido haciendo durante estos años. Para ese momento, espero que PANGEA ya esté al menos en su primera parte, disponible para descarga.</p>
+<p>Y para finalizar, comentar que hoy día 26 de octubre, un servidor hace 29 años que vino al mundo. Estáis invitados a una caña y a unas aceitunas a mi salud y a la de PANGEA en vuestro bar más cercano.</p>
+<div class="blog-imgs"><figure><img src="/assets/blog/014-XmasCard2008_preview.jpg" width="600" height="328" alt="" loading="lazy"></figure></div>
+  </div>
+  <p class="blog-orig"><a href="https://lleans-pangea.blogspot.com/2008/10/nuevos-avances-iron-maiden-y-cumpleaos.html" target="_blank" rel="noopener nofollow">Entrada original en Blogger</a></p>
+  <nav class="blog-nav" aria-label="Volver al índice del blog"><a class="prev" rel="prev" href="/historia/blog/2008-10-23-un-alto-en-el-camino/"><small>Entrada anterior</small>Un alto en el camino</a><a class="next" rel="next" href="/historia/blog/2008-11-03-sin-plazo-de-salida-inmediato/"><small>Entrada siguiente</small>Sin plazo de salida inmediato.</a></nav>
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+</article>
+
+  </main>
+
+  <footer class="site-footer">
+    <section class="wishlist">
+      <h2>Añádelo a tu lista de deseados</h2>
+      <iframe src="https://store.steampowered.com/widget/4394080/" title="PANGEA en Steam" width="646" height="190" loading="lazy"></iframe>
+    </section>
+    
+    
+    <p class="legal">
+      © 2026 Lleans Games Studio ·
+      Contacto:
+      <a href="mailto:frank.frantic@pangeachronicles.com">frank.frantic@pangeachronicles.com</a>
+    </p>
+    <p class="credit">Tipografía Evil Empire, de Tup Wanders (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)</p>
+  </footer>
+
+  <script src="/js/site.js" defer></script>
+  <!-- Cloudflare Web Analytics (sin cookies) -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9573682efcec49629a2da92417e5b42c"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

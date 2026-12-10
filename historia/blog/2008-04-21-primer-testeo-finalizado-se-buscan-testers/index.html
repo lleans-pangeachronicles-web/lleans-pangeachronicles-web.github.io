@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Primer testeo... FINALIZADO!. Se buscan TESTERS. — PANGEA: Chronicles of the Lost Continent</title>
+  <meta name="description" content="Entrada del diario de desarrollo original de PANGEA (2008-04-21)">
+  <link rel="canonical" href="https://www.pangeachronicles.com/historia/blog/2008-04-21-primer-testeo-finalizado-se-buscan-testers/">
+  <meta name="theme-color" content="#0b0a0c">
+
+  <!-- Versiones de la página en cada idioma -->
+  <link rel="alternate" hreflang="es" href="https://www.pangeachronicles.com/historia/blog/2008-04-21-primer-testeo-finalizado-se-buscan-testers/">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, X, Facebook, Discord…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:title" content="Primer testeo... FINALIZADO!. Se buscan TESTERS. — PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:description" content="Entrada del diario de desarrollo original de PANGEA (2008-04-21)">
+  <meta property="og:url" content="https://www.pangeachronicles.com/historia/blog/2008-04-21-primer-testeo-finalizado-se-buscan-testers/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+
+  
+  
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/evil-empire.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className += " js";</script>
+  <script>
+  // Primera visita: idioma del navegador (si el visitante ya eligió, no se redirige).
+  try {
+    if (!localStorage.getItem("pangea-lang")) {
+      var n = (navigator.language || "es").slice(0, 2).toLowerCase();
+      if (["es", "ca", "gl", "eu"].indexOf(n) === -1) {
+        location.replace("/en" + location.pathname + location.search + location.hash);
+      }
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="PANGEA: Chronicles of the Lost Continent">
+        <img src="/assets/logo.webp" width="1100" height="612" alt="PANGEA: Chronicles of the Lost Continent">
+      </a>
+
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Navegación principal">
+        <ul><li><a href="/">Inicio</a></li><li><a href="/capturas/">Capturas</a></li><li><a href="/novedades/">Novedades</a></li><li><a href="/historia/" aria-current="page">Historia</a></li><li><a href="/prensa/">Prensa</a></li><li><a href="/descargas/">Descargas</a></li></ul>
+      </nav>
+
+      <div class="tools">
+        <a class="hdr-steam" href="https://store.steampowered.com/app/4394080/?utm_source=web&amp;utm_medium=referral&amp;utm_campaign=proximamente" target="_blank" rel="noopener" aria-label="Lista de deseados">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.4 2.4h1.6c.8-1.3 2.3-2.4 4.4-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          <span class="txt">Lista de deseados</span>
+        </a>
+        <nav class="lang" aria-label="Idioma">
+          <span aria-current="true">ES</span><a href="/en/historia/blog/" hreflang="en" lang="en" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    
+    <article class="blog blog-entry">
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+  <header class="long-head">
+    <h1>Primer testeo... FINALIZADO!. Se buscan TESTERS.</h1>
+    <p class="byline"><time datetime="2008-04-21">21 de abril de 2008</time></p>
+    <p class="blog-tags"><span class="sr-only">Etiquetas: </span><span class="tag">beta</span> <span class="tag">capturas</span> <span class="tag">musica</span> <span class="tag">testeo</span></p>
+  </header>
+  <div class="prose blog-body" lang="es">
+    <p>No me lo puedo creer. Tras finalizar con éxito esta fase (después de mas de dos meses de testeos), el momento de testear la "pre-beta" ha llegado.</p>
+<p>Anoche ocurrió un momento histórico. Tras estar varios meses testeando por partes, y más recientemente intentando jugar "del tirón" todo el juego, por fín anoche pudo ser completado de principio a fin sin la aparición de bugs importantes.  Es normal que en cada testeo vayan apareciendo nuevos problemas o bugs, y anoche no fué una excepción. Pero lo que si fué una novedad es que esos bugs no impidieron el desarrollo normal del juego. Vamos, que no eran influyentes ni creaban "callejones sin salida". Son unos pequeños ajustes de uso con objetos, inclusión de algún que otro sonido, limitar alguna acción que debe hacerse después de otra anterior, pero en definitiva, nada importante.</p>
+<p>Ahora...¿cual es el siguiente paso?.  Ahora necesito TESTERS PARA PANGEA. El juego (mejor dicho su primera mitad) no está terminado al 100%, pues aún faltan algunos temas musicales para crear los ambientes adecuados, pero se puede testear el juego a falta de terminar este aspecto, el musical, que es un proceso lento y muy dependiente de la disponibilidad del músico de turno, que, ahora mismo, está un poco liado.  Yo preferiría de todas todas lanzar la "pre-beta" con toda la música, pero puede que eso tarde demasiado, y mientras, durante ese tiempo, se pueden ir solucionando cosas.</p>
+<p>Lo dicho: Busco TESTERS PARA PANGEA.  ¿Que es necesario para ser tester? Experiencia y horas de vuelo en en AG (aunque eso es relativo), tiempo libre, ilusión por participar en un proyecto ajeno, imaginación y ganas de jugar. A cambio, sólamente puedo ofrecer poner el nombre del tester en los créditos de PANGEA, además de gratitud eterna.  Por motivos de control sobre la "pre-beta", y con el ánimo de que no se disperse demasiado por esas redes del señor, sólamente voy a necesitar unos 5-6 testers.</p>
+<p>Los interesados que me envíen un email y les proporcionaré una dirección de descarga para bajarse la "pre-beta" de PANGEA. También estoy pensando en crear un formulario para que los testers puedan informarme correctamente de los bugs encontrados, y solucionarlos.</p>
+<p>Igualmente, si alguien tiene experiencia en testeo de AG, que contacte conmigo.</p>
+<p>Y como estoy más contento que unas pascuas, cuelgo un par de imágenes inéditas del juego, para disfrute general.  Si quieres ver más capturas de PANGEA, mira en este hilo, y en este, mientras que en en este otro y otro encontrarás algunos personajes.</p>
+<div class="blog-imgs"><figure><img src="/assets/blog/009-009.jpg" width="800" height="480" alt="" loading="lazy"></figure><figure><img src="/assets/blog/010-012.jpg" width="640" height="480" alt="" loading="lazy"></figure><figure><img src="/assets/blog/009-009.jpg" width="800" height="480" alt="" loading="lazy"></figure><figure><img src="/assets/blog/010-012.jpg" width="640" height="480" alt="" loading="lazy"></figure></div>
+<ul class="blog-links"><li><a href="mailto:maidnet@hotmail.com">maidnet@hotmail.com</a></li><li><a href="/historia/blog/2008-02-19-6-primeras-pantallas/">6 primeras pantallas</a></li><li><a href="/historia/blog/2008-02-21-un-poco-de-historia-desde-el-fondo-del-cajon/">Un poco de historia desde el fondo del cajón</a></li><li><a href="/historia/blog/2008-02-16-personajes-de-pangea-1-frank-frantic/">Personajes de PANGEA 1. Frank Frantic</a></li><li><a href="/historia/blog/2008-02-26-secundarios-de-pangea/">Secundarios de PANGEA</a></li></ul>
+  </div>
+  <p class="blog-orig"><a href="https://lleans-pangea.blogspot.com/2008/04/primer-testeo-finalizado-se-buscan.html" target="_blank" rel="noopener nofollow">Entrada original en Blogger</a></p>
+  <nav class="blog-nav" aria-label="Volver al índice del blog"><a class="prev" rel="prev" href="/historia/blog/2008-04-13-a-pocos-metros-de-la-meta-historia-parte-2/"><small>Entrada anterior</small>A pocos metros de la meta. Historia parte 2</a><a class="next" rel="next" href="/historia/blog/2008-04-29-nuevos-temas-bugs-solucionados-y-sigo-buscando-testers/"><small>Entrada siguiente</small>Nuevos temas, bugs solucionados y sigo buscando TESTERS</a></nav>
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+</article>
+
+  </main>
+
+  <footer class="site-footer">
+    <section class="wishlist">
+      <h2>Añádelo a tu lista de deseados</h2>
+      <iframe src="https://store.steampowered.com/widget/4394080/" title="PANGEA en Steam" width="646" height="190" loading="lazy"></iframe>
+    </section>
+    
+    
+    <p class="legal">
+      © 2026 Lleans Games Studio ·
+      Contacto:
+      <a href="mailto:frank.frantic@pangeachronicles.com">frank.frantic@pangeachronicles.com</a>
+    </p>
+    <p class="credit">Tipografía Evil Empire, de Tup Wanders (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)</p>
+  </footer>
+
+  <script src="/js/site.js" defer></script>
+  <!-- Cloudflare Web Analytics (sin cookies) -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9573682efcec49629a2da92417e5b42c"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

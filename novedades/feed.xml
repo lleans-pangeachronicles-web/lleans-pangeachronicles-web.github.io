@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PANGEA: Chronicles of the Lost Continent — Novedades</title>
+    <link>https://www.pangeachronicles.com/novedades/</link>
+    <description>Noticias sobre PANGEA: Chronicles of the Lost Continent y su desarrollo.</description>
+    <language>es</language>
+    <atom:link href="https://www.pangeachronicles.com/novedades/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Frank vende: las revistas del callejón</title>
+      <link>https://www.pangeachronicles.com/novedades/frank-vende-revistas/</link>
+      <guid isPermaLink="true">https://www.pangeachronicles.com/novedades/frank-vende-revistas/</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Humor</category>
+      <description>Frank ha encontrado unas revistas en un callejón y las vende casi nuevas. Bueno, huelen un poco a contenedor.</description>
+    </item>
+    <item>
+      <title>22 años en un vídeo: la misma escena en 2009, 2015 y 2026</title>
+      <link>https://www.pangeachronicles.com/novedades/22-anos-en-un-video/</link>
+      <guid isPermaLink="true">https://www.pangeachronicles.com/novedades/22-anos-en-un-video/</guid>
+      <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Desarrollo</category>
+      <description>Empecé PANGEA a finales de 2004. Este vídeo enseña la misma escena del juego en 2009, 2015 y 2026.</description>
+    </item>
+    <item>
+      <title>22 años haciendo PANGEA: la historia, contada en Abandonsocios</title>
+      <link>https://www.pangeachronicles.com/novedades/22-anos-haciendo-pangea/</link>
+      <guid isPermaLink="true">https://www.pangeachronicles.com/novedades/22-anos-haciendo-pangea/</guid>
+      <pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Desarrollo</category>
+      <description>Empecé PANGEA a finales de 2004. Esta es la historia de cómo una aventura gráfica hecha por una sola persona tardó 22 años en llegar a Steam.</description>
+    </item>
+    <item>
+      <title>Primer tráiler de PANGEA y página de Steam abierta</title>
+      <link>https://www.pangeachronicles.com/novedades/primer-trailer/</link>
+      <guid isPermaLink="true">https://www.pangeachronicles.com/novedades/primer-trailer/</guid>
+      <pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Anuncio</category>
+      <description>PANGEA ya tiene página en Steam y primer tráiler. Frank Frantic te lo cuenta a su manera.</description>
+    </item>
+  </channel>
+</rss>

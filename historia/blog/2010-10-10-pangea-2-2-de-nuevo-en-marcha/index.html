@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PANGEA 2/2 de nuevo en marcha — PANGEA: Chronicles of the Lost Continent</title>
+  <meta name="description" content="Entrada del diario de desarrollo original de PANGEA (2010-10-10)">
+  <link rel="canonical" href="https://www.pangeachronicles.com/historia/blog/2010-10-10-pangea-2-2-de-nuevo-en-marcha/">
+  <meta name="theme-color" content="#0b0a0c">
+
+  <!-- Versiones de la página en cada idioma -->
+  <link rel="alternate" hreflang="es" href="https://www.pangeachronicles.com/historia/blog/2010-10-10-pangea-2-2-de-nuevo-en-marcha/">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, X, Facebook, Discord…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:title" content="PANGEA 2/2 de nuevo en marcha — PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:description" content="Entrada del diario de desarrollo original de PANGEA (2010-10-10)">
+  <meta property="og:url" content="https://www.pangeachronicles.com/historia/blog/2010-10-10-pangea-2-2-de-nuevo-en-marcha/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+
+  
+  
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/evil-empire.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className += " js";</script>
+  <script>
+  // Primera visita: idioma del navegador (si el visitante ya eligió, no se redirige).
+  try {
+    if (!localStorage.getItem("pangea-lang")) {
+      var n = (navigator.language || "es").slice(0, 2).toLowerCase();
+      if (["es", "ca", "gl", "eu"].indexOf(n) === -1) {
+        location.replace("/en" + location.pathname + location.search + location.hash);
+      }
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="PANGEA: Chronicles of the Lost Continent">
+        <img src="/assets/logo.webp" width="1100" height="612" alt="PANGEA: Chronicles of the Lost Continent">
+      </a>
+
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Navegación principal">
+        <ul><li><a href="/">Inicio</a></li><li><a href="/capturas/">Capturas</a></li><li><a href="/novedades/">Novedades</a></li><li><a href="/historia/" aria-current="page">Historia</a></li><li><a href="/prensa/">Prensa</a></li><li><a href="/descargas/">Descargas</a></li></ul>
+      </nav>
+
+      <div class="tools">
+        <a class="hdr-steam" href="https://store.steampowered.com/app/4394080/?utm_source=web&amp;utm_medium=referral&amp;utm_campaign=proximamente" target="_blank" rel="noopener" aria-label="Lista de deseados">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.4 2.4h1.6c.8-1.3 2.3-2.4 4.4-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          <span class="txt">Lista de deseados</span>
+        </a>
+        <nav class="lang" aria-label="Idioma">
+          <span aria-current="true">ES</span><a href="/en/historia/blog/" hreflang="en" lang="en" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    
+    <article class="blog blog-entry">
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+  <header class="long-head">
+    <h1>PANGEA 2/2 de nuevo en marcha</h1>
+    <p class="byline"><time datetime="2010-10-10">10 de octubre de 2010</time></p>
+    <p class="blog-tags"><span class="sr-only">Etiquetas: </span><span class="tag">desarrollo</span> <span class="tag">Historia</span> <span class="tag">pangea</span> <span class="tag">puzzle</span> <span class="tag">segunda parte</span></p>
+  </header>
+  <div class="prose blog-body" lang="es">
+    <p>Saludos a los bienaventurados que aún visiten este blog.</p>
+<p>Tras más de medio año de inactividad total en el desarrollo de PANGEA 2/2, y tras mucho mucho tiempo sin actualizar el blog,  publico esta entrada para anunciar la puesta en marcha (de nuevo) de la preproduccion de la segunda parte. </p>
+<p>En estos momentos me encuentro escribiendo el desarrollo de esta segunda parte,y de momento tengo buenas sensaciones. Tras mucho tiempo alejado del juego, he madurado algunas ideas y ya he trazado una linea de acontecimientos que desencadenan en el final de la historia. Ahora viene una de las partes mas dificiles, escribir los puzzles. Es algo que te llega a bloquear en ocasiones, pues parece que no puedes huir de los tópicos o lo que se te ocurre es tan entrevesado que no lo pillas ni tu mismo. Tengo ya tres puzzles escritos y me quedan muchos mas.</p>
+<p>Los primeros dos puzzles los diseñé de cabeza, sin storyboards o esquemas, pero el tercero si que lo he tenido que dibujar primero. El primer puzzle de la segunda parte lo maduré mucho en la cabeza, pero me dejaba en una posición de la cual no sabía muy bien como salir. Eso me bloqueó y decidí dejar de lado por un tiempo el desarrollo, para volver cuando tuviera las ideas mas claras. Y hasta hoy.</p>
+<p>El segundo puzzle es mas sencillo, y por tanto no me hicieron falta esquemas, pero este tercer puzzle es más largo e intervienen diferentes localizaciones, por lo que decidí dibujar primero dichas localizaciones en pequeños esquemas, y a medida que iba dibujando, con una primera idea, iba hilvanando la historia, hasta tener el puzzle montado en la cabeza. Cuando esto ocurre, es cuando lo plasmo en palabras, lo explico en un desarrollo que es como un diario. Frank habla en primera persona de lo que ve, lo que le ocurre o las cosas que hace para avanzar en la historia. Es una forma de tener siempre presente quien es el protagonista y lo que debe hacer. Tambien te ayuda a ir planteando algunos diálogos para algunas escenas y corregir cosas que piensas en un primer momento que funcionarian, pero luego ves que no.</p>
+<p>Pues eso, que estoy de nuevo en el ajo, que si alguien quiere colaborar en algun aspecto tanto técnico como creativo (a nivel de puzzles e historia), que contacte a traves de este blog o por el correo maidnet@hotmail.com</p>
+<p>Saludos de nuevo a todos y hasta la proxima entrada.</p>
+<div class="blog-imgs"><figure><img src="/assets/blog/043-_DSC0334.jpg" width="1000" height="1352" alt="" loading="lazy"></figure><figure><img src="/assets/blog/044-_DSC0335.jpg" width="1000" height="1339" alt="" loading="lazy"></figure><figure><img src="/assets/blog/045-_DSC0336.jpg" width="1000" height="1379" alt="" loading="lazy"></figure><figure><img src="/assets/blog/046-_DSC0337.jpg" width="1000" height="1393" alt="" loading="lazy"></figure><figure><img src="/assets/blog/047-_DSC0338.jpg" width="1000" height="1481" alt="" loading="lazy"></figure></div>
+  </div>
+  <p class="blog-orig"><a href="https://lleans-pangea.blogspot.com/2010/10/pangea-22-de-nuevo-en-marcha.html" target="_blank" rel="noopener nofollow">Entrada original en Blogger</a></p>
+  <nav class="blog-nav" aria-label="Volver al índice del blog"><a class="prev" rel="prev" href="/historia/blog/2010-03-25-que-esperas-de-pangea-2-2/"><small>Entrada anterior</small>¿Que esperas de PANGEA 2/2?</a><a class="next" rel="next" href="/historia/blog/2010-10-28-primer-aniversario-de-pangea-1-2/"><small>Entrada siguiente</small>Primer aniversario de PANGEA 1/2</a></nav>
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+</article>
+
+  </main>
+
+  <footer class="site-footer">
+    <section class="wishlist">
+      <h2>Añádelo a tu lista de deseados</h2>
+      <iframe src="https://store.steampowered.com/widget/4394080/" title="PANGEA en Steam" width="646" height="190" loading="lazy"></iframe>
+    </section>
+    
+    
+    <p class="legal">
+      © 2026 Lleans Games Studio ·
+      Contacto:
+      <a href="mailto:frank.frantic@pangeachronicles.com">frank.frantic@pangeachronicles.com</a>
+    </p>
+    <p class="credit">Tipografía Evil Empire, de Tup Wanders (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)</p>
+  </footer>
+
+  <script src="/js/site.js" defer></script>
+  <!-- Cloudflare Web Analytics (sin cookies) -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9573682efcec49629a2da92417e5b42c"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

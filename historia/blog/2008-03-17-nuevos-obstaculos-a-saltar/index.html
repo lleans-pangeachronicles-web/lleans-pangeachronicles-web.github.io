@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevos obstáculos a saltar. — PANGEA: Chronicles of the Lost Continent</title>
+  <meta name="description" content="Entrada del diario de desarrollo original de PANGEA (2008-03-17)">
+  <link rel="canonical" href="https://www.pangeachronicles.com/historia/blog/2008-03-17-nuevos-obstaculos-a-saltar/">
+  <meta name="theme-color" content="#0b0a0c">
+
+  <!-- Versiones de la página en cada idioma -->
+  <link rel="alternate" hreflang="es" href="https://www.pangeachronicles.com/historia/blog/2008-03-17-nuevos-obstaculos-a-saltar/">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, X, Facebook, Discord…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:title" content="Nuevos obstáculos a saltar. — PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:description" content="Entrada del diario de desarrollo original de PANGEA (2008-03-17)">
+  <meta property="og:url" content="https://www.pangeachronicles.com/historia/blog/2008-03-17-nuevos-obstaculos-a-saltar/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+
+  
+  
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/evil-empire.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className += " js";</script>
+  <script>
+  // Primera visita: idioma del navegador (si el visitante ya eligió, no se redirige).
+  try {
+    if (!localStorage.getItem("pangea-lang")) {
+      var n = (navigator.language || "es").slice(0, 2).toLowerCase();
+      if (["es", "ca", "gl", "eu"].indexOf(n) === -1) {
+        location.replace("/en" + location.pathname + location.search + location.hash);
+      }
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="PANGEA: Chronicles of the Lost Continent">
+        <img src="/assets/logo.webp" width="1100" height="612" alt="PANGEA: Chronicles of the Lost Continent">
+      </a>
+
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Navegación principal">
+        <ul><li><a href="/">Inicio</a></li><li><a href="/capturas/">Capturas</a></li><li><a href="/novedades/">Novedades</a></li><li><a href="/historia/" aria-current="page">Historia</a></li><li><a href="/prensa/">Prensa</a></li><li><a href="/descargas/">Descargas</a></li></ul>
+      </nav>
+
+      <div class="tools">
+        <a class="hdr-steam" href="https://store.steampowered.com/app/4394080/?utm_source=web&amp;utm_medium=referral&amp;utm_campaign=proximamente" target="_blank" rel="noopener" aria-label="Lista de deseados">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.4 2.4h1.6c.8-1.3 2.3-2.4 4.4-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          <span class="txt">Lista de deseados</span>
+        </a>
+        <nav class="lang" aria-label="Idioma">
+          <span aria-current="true">ES</span><a href="/en/historia/blog/" hreflang="en" lang="en" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    
+    <article class="blog blog-entry">
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+  <header class="long-head">
+    <h1>Nuevos obstáculos a saltar.</h1>
+    <p class="byline"><time datetime="2008-03-17">17 de marzo de 2008</time></p>
+    <p class="blog-tags"><span class="sr-only">Etiquetas: </span><span class="tag">Edpack</span> <span class="tag">testeo</span></p>
+  </header>
+  <div class="prose blog-body" lang="es">
+    <p>Como decía en un post anterior, hacer una aventura gráfica es en sí mismo toda una aventura. </p>
+<p>Ayer detecté un bug preocupante.  Como ya tenía gran parte del juego más o menos testeado, decidí jugar desde el principio hasta encontrar el siguiente bug que me limitara el desarrollo, o mejor dicho, hasta que el juego petara. Y vaya si petó.</p>
+<p>Llevaba una hora y pico jugando cuando, al recoger un objeto, me dí cuenta que no lo añadía al inventario.  Pensé que era que faltaba la línea de script que añade el objeto.  Vi el script y sí que la tenía.  Hice otra prueba, con otro objeto, a ver si era problema de ese objeto en especial.  Pero no.  El problema (a falta de indagar más profundamente, pero ya era bastante tarde ) parece ser que es del WME, pues aparentemente no acepta más de X objetos en el inventario.  Sinceramente, me extraña mucho este extremo, ya que no tiene demasiado sentido limitar la capacidad del inventario. Tengo que enviar un correo al creador de WME, al cual ya he recurrido en otras ocasiones, y darle un buen repaso al foro de WME a ver si hay alguna información al respecto.</p>
+<p>Aparte de este problema (que me ha recordado al ocurrido hace muchos años con el EdPack, comentado en otro post), el testeo iba bastante bien.  Como he dicho, conseguí jugar más de una hora (teniendo en cuenta que conozco perfectamente todos los pasos a realizar), y los bugs que iban saliendo ya eran de carácter leve.  De todos modos no quiero pensar que esto vaya a suponer un obstáculo definitivo para el lanzamiento del juego, por lo que espero poder solucionarlo cuanto antes.</p>
+<ul class="blog-links"><li><a href="http://forum.dead-code.org/" target="_blank" rel="noopener nofollow">http://forum.dead-code.org/</a></li><li><a href="http://www.dead-code.org/" target="_blank" rel="noopener nofollow">http://www.dead-code.org/</a></li><li><a href="/historia/blog/2008-02-21-un-poco-de-historia-desde-el-fondo-del-cajon/">Un poco de historia desde el fondo del cajón</a></li></ul>
+  </div>
+  <p class="blog-orig"><a href="https://lleans-pangea.blogspot.com/2008/03/nuevos-obstculos-saltar.html" target="_blank" rel="noopener nofollow">Entrada original en Blogger</a></p>
+  <nav class="blog-nav" aria-label="Volver al índice del blog"><a class="prev" rel="prev" href="/historia/blog/2008-03-12-sigo-de-pruebas/"><small>Entrada anterior</small>Sigo de pruebas</a><a class="next" rel="next" href="/historia/blog/2008-03-19-siguen-los-problemas-con-el-inventario/"><small>Entrada siguiente</small>Siguen los problemas con el inventario.</a></nav>
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+</article>
+
+  </main>
+
+  <footer class="site-footer">
+    <section class="wishlist">
+      <h2>Añádelo a tu lista de deseados</h2>
+      <iframe src="https://store.steampowered.com/widget/4394080/" title="PANGEA en Steam" width="646" height="190" loading="lazy"></iframe>
+    </section>
+    
+    
+    <p class="legal">
+      © 2026 Lleans Games Studio ·
+      Contacto:
+      <a href="mailto:frank.frantic@pangeachronicles.com">frank.frantic@pangeachronicles.com</a>
+    </p>
+    <p class="credit">Tipografía Evil Empire, de Tup Wanders (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)</p>
+  </footer>
+
+  <script src="/js/site.js" defer></script>
+  <!-- Cloudflare Web Analytics (sin cookies) -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9573682efcec49629a2da92417e5b42c"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

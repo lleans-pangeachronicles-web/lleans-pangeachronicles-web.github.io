@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo testeo a la vista. — PANGEA: Chronicles of the Lost Continent</title>
+  <meta name="description" content="Entrada del diario de desarrollo original de PANGEA (2009-05-24)">
+  <link rel="canonical" href="https://www.pangeachronicles.com/historia/blog/2009-05-24-nuevo-testeo-a-la-vista/">
+  <meta name="theme-color" content="#0b0a0c">
+
+  <!-- Versiones de la página en cada idioma -->
+  <link rel="alternate" hreflang="es" href="https://www.pangeachronicles.com/historia/blog/2009-05-24-nuevo-testeo-a-la-vista/">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, X, Facebook, Discord…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:title" content="Nuevo testeo a la vista. — PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:description" content="Entrada del diario de desarrollo original de PANGEA (2009-05-24)">
+  <meta property="og:url" content="https://www.pangeachronicles.com/historia/blog/2009-05-24-nuevo-testeo-a-la-vista/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+
+  
+  
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/evil-empire.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className += " js";</script>
+  <script>
+  // Primera visita: idioma del navegador (si el visitante ya eligió, no se redirige).
+  try {
+    if (!localStorage.getItem("pangea-lang")) {
+      var n = (navigator.language || "es").slice(0, 2).toLowerCase();
+      if (["es", "ca", "gl", "eu"].indexOf(n) === -1) {
+        location.replace("/en" + location.pathname + location.search + location.hash);
+      }
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="PANGEA: Chronicles of the Lost Continent">
+        <img src="/assets/logo.webp" width="1100" height="612" alt="PANGEA: Chronicles of the Lost Continent">
+      </a>
+
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Navegación principal">
+        <ul><li><a href="/">Inicio</a></li><li><a href="/capturas/">Capturas</a></li><li><a href="/novedades/">Novedades</a></li><li><a href="/historia/" aria-current="page">Historia</a></li><li><a href="/prensa/">Prensa</a></li><li><a href="/descargas/">Descargas</a></li></ul>
+      </nav>
+
+      <div class="tools">
+        <a class="hdr-steam" href="https://store.steampowered.com/app/4394080/?utm_source=web&amp;utm_medium=referral&amp;utm_campaign=proximamente" target="_blank" rel="noopener" aria-label="Lista de deseados">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.4 2.4h1.6c.8-1.3 2.3-2.4 4.4-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          <span class="txt">Lista de deseados</span>
+        </a>
+        <nav class="lang" aria-label="Idioma">
+          <span aria-current="true">ES</span><a href="/en/historia/blog/" hreflang="en" lang="en" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    
+    <article class="blog blog-entry">
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+  <header class="long-head">
+    <h1>Nuevo testeo a la vista.</h1>
+    <p class="byline"><time datetime="2009-05-24">24 de mayo de 2009</time></p>
+    <p class="blog-tags"><span class="sr-only">Etiquetas: </span><span class="tag">bugs</span> <span class="tag">desarrollo</span> <span class="tag">musica</span> <span class="tag">optimización</span> <span class="tag">pangea</span> <span class="tag">programación</span> <span class="tag">script</span> <span class="tag">testeo</span></p>
+  </header>
+  <div class="prose blog-body" lang="es">
+    <p>Parece que por fín voy viendo el final del túnel, pero aún quedan algunas cosillas por rematar.</p>
+<p>Tras el último post, hice el testeo definitivo. Ya no salieron bugs, y creo que he conseguido reducir en gran número las variables globales utilizadas en los scripts. También he utilizado un comando para descargar todas las animaciones del juego una vez han sido utilizadas, y no descarto en un futuro intentar corregir algunos otros aspectos que de momento no voy a tocar.</p>
+<p>Espero que todo este esfuerzo retocando el script repercuta directamente en la reducción del tiempo de cargado/salvado de partidas, el aspecto más crítico y complejo de todo el proyecto. Es curioso como todo el trabajo se puede ver empañado por un aspecto que no logro controlar. Espero que los nuevos testeos en XP reduzcan sus tiempos de cargado/salvado, pues en VISTA los resultados son bastante buenos.</p>
+<p>También he actualizado créditos de PANGEA, y he reducido el número de testers sólamente a aquellos que han respondido y puteado de una forma más o menos intensa a PANGEA. Los que de momento (la lista no está cerrada y pueden haber alguna baja o alta) conforman la plantilla de testers oficiales son: Javier Arche, Cireja, Asensio López, MikeLogan y un servidor.  Algunos de los primeros testers apareceran en colaboraciones, pues considero que no aplicaron la intensidad deseada en un testeo. Y alguno de los que en principio se ofreció pero nunca más se supo, pues nada, esos no apareceran en ningún sitio.</p>
+<p>En las próximas horas pasaré la nueva beta al equipo de testers, con el fin de que lo vuelvan a probar, y me digan sus impresiones finales.</p>
+<p>En el asunto del tema principal de momento sigo sin novedades al respecto. Ese es otro de los temas enquistados y espinosos de PANGEA. Después de tres músicos aún sigo sin tener un tema principal para el juego, y es algo que está empezando a inquietarme.</p>
+  </div>
+  <p class="blog-orig"><a href="https://lleans-pangea.blogspot.com/2009/05/nuevo-testeo-la-vista.html" target="_blank" rel="noopener nofollow">Entrada original en Blogger</a></p>
+  <nav class="blog-nav" aria-label="Volver al índice del blog"><a class="prev" rel="prev" href="/historia/blog/2009-05-20-finalizadas-las-mejoras-y-sigo-sin-tema-principal/"><small>Entrada anterior</small>Finalizadas las mejoras y sigo sin tema principal</a><a class="next" rel="next" href="/historia/blog/2009-05-27-idas-y-venidas-ya-estoy-con-pangea-2-2/"><small>Entrada siguiente</small>Idas y venidas. Ya estoy con PANGEA 2/2</a></nav>
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+</article>
+
+  </main>
+
+  <footer class="site-footer">
+    <section class="wishlist">
+      <h2>Añádelo a tu lista de deseados</h2>
+      <iframe src="https://store.steampowered.com/widget/4394080/" title="PANGEA en Steam" width="646" height="190" loading="lazy"></iframe>
+    </section>
+    
+    
+    <p class="legal">
+      © 2026 Lleans Games Studio ·
+      Contacto:
+      <a href="mailto:frank.frantic@pangeachronicles.com">frank.frantic@pangeachronicles.com</a>
+    </p>
+    <p class="credit">Tipografía Evil Empire, de Tup Wanders (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)</p>
+  </footer>
+
+  <script src="/js/site.js" defer></script>
+  <!-- Cloudflare Web Analytics (sin cookies) -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9573682efcec49629a2da92417e5b42c"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

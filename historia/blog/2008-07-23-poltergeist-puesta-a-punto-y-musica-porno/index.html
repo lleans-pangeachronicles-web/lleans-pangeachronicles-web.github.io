@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poltergeist, puesta a punto y música porno. — PANGEA: Chronicles of the Lost Continent</title>
+  <meta name="description" content="Entrada del diario de desarrollo original de PANGEA (2008-07-23)">
+  <link rel="canonical" href="https://www.pangeachronicles.com/historia/blog/2008-07-23-poltergeist-puesta-a-punto-y-musica-porno/">
+  <meta name="theme-color" content="#0b0a0c">
+
+  <!-- Versiones de la página en cada idioma -->
+  <link rel="alternate" hreflang="es" href="https://www.pangeachronicles.com/historia/blog/2008-07-23-poltergeist-puesta-a-punto-y-musica-porno/">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, X, Facebook, Discord…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:title" content="Poltergeist, puesta a punto y música porno. — PANGEA: Chronicles of the Lost Continent">
+  <meta property="og:description" content="Entrada del diario de desarrollo original de PANGEA (2008-07-23)">
+  <meta property="og:url" content="https://www.pangeachronicles.com/historia/blog/2008-07-23-poltergeist-puesta-a-punto-y-musica-porno/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.pangeachronicles.com/assets/og-image.jpg">
+
+  
+  
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/evil-empire.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className += " js";</script>
+  <script>
+  // Primera visita: idioma del navegador (si el visitante ya eligió, no se redirige).
+  try {
+    if (!localStorage.getItem("pangea-lang")) {
+      var n = (navigator.language || "es").slice(0, 2).toLowerCase();
+      if (["es", "ca", "gl", "eu"].indexOf(n) === -1) {
+        location.replace("/en" + location.pathname + location.search + location.hash);
+      }
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="/" aria-label="PANGEA: Chronicles of the Lost Continent">
+        <img src="/assets/logo.webp" width="1100" height="612" alt="PANGEA: Chronicles of the Lost Continent">
+      </a>
+
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir el menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Navegación principal">
+        <ul><li><a href="/">Inicio</a></li><li><a href="/capturas/">Capturas</a></li><li><a href="/novedades/">Novedades</a></li><li><a href="/historia/" aria-current="page">Historia</a></li><li><a href="/prensa/">Prensa</a></li><li><a href="/descargas/">Descargas</a></li></ul>
+      </nav>
+
+      <div class="tools">
+        <a class="hdr-steam" href="https://store.steampowered.com/app/4394080/?utm_source=web&amp;utm_medium=referral&amp;utm_campaign=proximamente" target="_blank" rel="noopener" aria-label="Lista de deseados">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.4 2.4h1.6c.8-1.3 2.3-2.4 4.4-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          <span class="txt">Lista de deseados</span>
+        </a>
+        <nav class="lang" aria-label="Idioma">
+          <span aria-current="true">ES</span><a href="/en/historia/blog/" hreflang="en" lang="en" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    
+    <article class="blog blog-entry">
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+  <header class="long-head">
+    <h1>Poltergeist, puesta a punto y música porno.</h1>
+    <p class="byline"><time datetime="2008-07-23">23 de julio de 2008</time></p>
+    <p class="blog-tags"><span class="sr-only">Etiquetas: </span><span class="tag">bugs</span> <span class="tag">musica</span> <span class="tag">poltergeist</span> <span class="tag">porno</span> <span class="tag">testeo</span></p>
+  </header>
+  <div class="prose blog-body" lang="es">
+    <p>Yo no se que es lo que tiene el WME, pero a veces sucenden cosas... inexplicables... misteriosas... lo que yo personalmente suelo llamar POLTERGEIST.</p>
+<p>Tras solucionar los problemas citados en el anterior post, al poco tiempo uno de ellos volvió del mas allá para torturarme durante un par de días. Más concretamente, me refiero al "bug" del ESC para pasar la intro y cargar el menú de opciones.</p>
+<p>Funcionaba correctamente. Lo juro. Lo dejé funcionando, y prueba de ello era el juego compilado que hize esa misma noche. Pues por alguna razón desconocida, con el mismo codigo, con los mismos archivos, el compilado funcionaba y el "debug" no.  Al principio funcionaban los dos, pero un error no dejaba cargar el menú a la primera. Lo modifiqué y no funcionaba. Volví a dejarlo como estaba, y tampoco conseguí hacer que funcionara como estaba antes. Afortunadamente, tenía una copia de seguridad de antes del cambio, y la copié encima del código modificado. Sorprendentemente... ¡tampoco funcionaba!. Nada de lo que hiciera conseguía sacar al juego de ese aparente embrujo que me impedía solucionar un pequeño problema sin importancia. Parecía como si WME no reconociera el teclado. Los atajos de teclado dejaron de funcionar también inexplicablemente. Y ahí empecé a asustarme.</p>
+<p>Y tras un par de días dándole vueltas y más vueltas, probando, quitando código, haciendo uno nuevo, modificando, volviendo a los archivos de la copia de seguridad... pasó algo que aún no se muy bien como explicar. Ejecuté PANGEA en una ventana de Windows, y accedí a la consola de debug que se ejecuta en segundo plano. Ahí habían un montón de variables, scripts, y cosas que no se ni para que son ni como se usan. La cuestión es que estuve echándole un vistazo. Miré unos scripts, unas variables... pero lo curioso del tema es que cuando volví a ejecutar el juego... ¡¡¡FUNCIONABA!!! Lo que dejó de funcionar volvió a chutar de forma inexplicable. Aún no se decir que hizo que dejara de funcionar, ni que hizo que funcionara de nuevo. Es inquietante pensar que eso pueda suceder con otras cosas, porque deja fuera del alcance de la razón posibles soluciones o razonamientos para buscarlas. Ahora he tenido suerte y se ha "solucionado" como quien dice, él solo. Pero tiemblo de pensar que pueda aparecer otro "Poltergeist" más violento y dejarme tirado con un error inidentificable.</p>
+<p>En otro orden de cosas, una vez conseguí hacer funcionar de forma correcta el juego, me he enfrascado en un nuevo testeo del msimo. Este lo estoy ejecutando yo personalmente, antes de volver a facilitarlo a los testers. Aún voy solucionando algunas cosillas que salen, pero a un nivel muy bajo, como son algunos comentarios o descripciones, corrección de textos, algún "doble clic" que no funciona correctamente, mejora de algunos waypoints de ciertas scenes... básicamente rematando detalles y dejandolo a punto para el último testeo.</p>
+<p>También he añadido dos temas musicales más al juego. Son dos temas para el nightclub "BlackHole". Juan Pablo, el músico, está desaparecido desde hace un par de semanas. Estoy intentando contactar con él, pero no hay manera. Le pasé hace tiempo unos mp3 de música de película porno de los 70's para que se basara en ellos para la música del night club. Pero he decidido usar esos mismos mp3 para esa parte del juego. La verdad es que han quedado muy bien, y no desentonan en absoluto con la música realizada hasta el momento. En total , PANGEA consta de 17 temas musicales, de los cuales, cinco son de Oscar Bravo, diez de Juan Pablo de Miguel, y dos son "Emulecísticos". Aún así, espero ansiosamente el tema principal, para los créditos, y un par de temas para unas localizaciones, aunque tal y como está actualmente, el aspecto musical está bastante completo e incluso estoy pensando en dejarlo como está, sin añadir nuevos temas. Pero el principal si que es necesario.</p>
+<p>Pronto me pondré en contacto con los testers para un último y definitivo testeo antes del lanzamiento mundial (je je je) de PANGEA a primeros de septiembre.</p>
+<div class="blog-imgs"><figure><img src="/assets/blog/013-030ClubBlackHoleExterior_copy.jpg" width="1000" height="556" alt="" loading="lazy"></figure></div>
+  </div>
+  <p class="blog-orig"><a href="https://lleans-pangea.blogspot.com/2008/07/poltergeist-puesta-punto-y-msica-porno.html" target="_blank" rel="noopener nofollow">Entrada original en Blogger</a></p>
+  <nav class="blog-nav" aria-label="Volver al índice del blog"><a class="prev" rel="prev" href="/historia/blog/2008-07-07-pangea-finalizado-a-falta-de-la-musica/"><small>Entrada anterior</small>PANGEA finalizado a falta de la música.</a><a class="next" rel="next" href="/historia/blog/2008-08-07-segundo-testeo-oficial-en-marcha/"><small>Entrada siguiente</small>Segundo testeo oficial en marcha.</a></nav>
+  <p class="blog-back"><a href="/historia/blog/">&larr; Volver al índice del blog</a></p>
+</article>
+
+  </main>
+
+  <footer class="site-footer">
+    <section class="wishlist">
+      <h2>Añádelo a tu lista de deseados</h2>
+      <iframe src="https://store.steampowered.com/widget/4394080/" title="PANGEA en Steam" width="646" height="190" loading="lazy"></iframe>
+    </section>
+    
+    
+    <p class="legal">
+      © 2026 Lleans Games Studio ·
+      Contacto:
+      <a href="mailto:frank.frantic@pangeachronicles.com">frank.frantic@pangeachronicles.com</a>
+    </p>
+    <p class="credit">Tipografía Evil Empire, de Tup Wanders (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>)</p>
+  </footer>
+
+  <script src="/js/site.js" defer></script>
+  <!-- Cloudflare Web Analytics (sin cookies) -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9573682efcec49629a2da92417e5b42c"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>
